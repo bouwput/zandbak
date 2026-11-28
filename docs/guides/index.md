@@ -16,7 +16,7 @@ it's obvious the job actually finished.
 | Guide | Tags | Time |
 |---|---|---|
 | [Cron jobs](cron-jobs.md) | linux, automation | 20 min |
-| [De'Longhi Magnifica S ontkalken](delonghi-magnifica-s-ontkalken.md) | koffie, onderhoud | 45 min |
+| [De'Longhi Magnifica S descaling](delonghi-magnifica-s-ontkalken.md) | coffee, maintenance | 45 min |
 | [Telegram bot](telegram-bot.md) | telegram, notifications | 20 min |
 
 ## Writing a new one

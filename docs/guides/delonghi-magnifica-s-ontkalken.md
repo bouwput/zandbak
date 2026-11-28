@@ -1,55 +1,57 @@
 ---
-title: De'Longhi Magnifica S ontkalken
-tags: [guide, koffie, onderhoud]
+title: De'Longhi Magnifica S descaling
+tags: [guide, coffee, maintenance]
 difficulty: easy
 time: 45 min
 date: 2026-11-28
 ---
 
-# De'Longhi Magnifica S ontkalken (ECAM 22.110)
+# De'Longhi Magnifica S descaling (ECAM 22.110)
 
-Ontkalk de machine wanneer het rode lampje "Ontkalken" knippert. De hele cyclus duurt
-ongeveer 45 minuten, verdeeld over twee fasen.
+Descale the machine when the red "Descaling" light starts flashing. The full cycle takes
+about 45 minutes, split into two phases.
 
-**Middel:** schoonmaakazijn (De'Longhi adviseert EcoDecalk, maar azijn doet hetzelfde werk
-voor een fractie van de prijs).
+**Agent:** cleaning vinegar (De'Longhi recommends EcoDecalk, but vinegar does the same job
+for a fraction of the price).
 
 ## Before you start
 
-- Haal het waterfilter (indien aanwezig) uit de watertank.
-- Zet een bak klaar met een inhoud van minimaal 2 liter.
+- Remove the water filter (if fitted) from the water tank.
+- Have a container ready that holds at least 2 litres.
 
 ## Steps
 
-1. Machine aanzetten en wachten tot deze klaar is voor gebruik.
-2. Lekbakje en opvangbak legen en terugplaatsen.
-3. Watertank legen. Azijn erin tot niveau A, water toevoegen tot niveau B (1 liter).
-   Tank terugplaatsen.
-4. Bak van min. 2 liter onder de cappuccinomaker en de koffie-uitlopen plaatsen.
-5. Wachten tot de koffielampjes constant branden.
-6. Ontkalkknop min. 5 sec. ingedrukt houden — het programma start, het lampje op de knop
-   brandt continu.
-7. Wanneer het lampje knippert: draaiknop heet water/stoom in stand **I** draaien.
-8. Wachten tot het lampje opnieuw knippert: draaiknop in stand **O** draaien.
-   Eerste fase klaar.
-9. Watertank legen, omspoelen en opnieuw vullen met azijnoplossing tot niveau B.
-   Bak legen (indien vol).
-10. Stappen 6-8 herhalen: tweede fase door de machine.
-11. Na afloop: tank legen, grondig spoelen en vullen met vers water. Nog een spoelronde
-    draaien (knop 5 sec. vasthouden, stand I, dan stand O) tot de tank leeg is.
+1. Switch the machine on and wait until it's ready for use.
+2. Empty the drip tray and the grounds container, then put both back.
+3. Empty the water tank. Add vinegar up to level A, then water up to level B (1 litre).
+   Put the tank back.
+4. Place the 2-litre container under the cappuccino maker and the coffee spouts.
+5. Wait until the coffee lights are on steadily.
+6. Press and hold the descaling button for at least 5 seconds — the programme starts, and
+   the light on the button stays on continuously.
+7. When the light flashes: turn the hot water/steam knob to position **I**.
+8. Wait until the light flashes again: turn the knob to position **O**.
+   First phase done.
+9. Empty the water tank, rinse it, and refill it with the vinegar solution up to level B.
+   Empty the container if it's getting full.
+10. Repeat steps 6-8: second phase through the machine.
+11. When finished: empty the tank, rinse it thoroughly, and fill it with fresh water. Run
+    one more rinse cycle (hold the button 5 seconds, position I, then position O) until
+    the tank is empty.
 
 ## Gotchas
 
-- Spoel na afloop goed door met vers water: restjes azijn geven de koffie een zure smaak.
-- De standaard ontkalkcyclus is afgestemd op EcoDecalk; bij azijn is een volledige dubbele
-  ronde (fase 1 + 2 + spoelronde) gebruikelijk.
+- Rinse thoroughly with fresh water afterwards: vinegar residue gives the coffee a sour
+  taste.
+- The standard descale cycle is calibrated for EcoDecalk; with vinegar a full double round
+  (phase 1 + 2 + rinse cycle) is the usual approach.
 
 ## Done when
 
-- Het ontkalklampje brandt niet meer knipperend (of uit) en de spoelronde met vers water
-  is door de machine.
+- The descaling light is no longer flashing (or off) and the fresh-water rinse has gone
+  through the machine.
 
 ## Sources
 
-- [De'Longhi FAQ: Magnifica S ontkalken en reinigen](https://www.delonghi.com/nl-nl/faqs/Magnifica-S:-Ontkalken-en-reinigen/a/570856)
-- Gebruiksaanwijzing ECAM 22.110
+- [De'Longhi FAQ: Magnifica S descaling and cleaning](https://www.delonghi.com/nl-nl/faqs/Magnifica-S:-Ontkalken-en-reinigen/a/570856)
+- ECAM 22.110 user manual
