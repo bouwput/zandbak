@@ -34,17 +34,14 @@ for a fraction of the price).
    First phase done.
 9. Empty the water tank, rinse it, and refill it with the vinegar solution up to level B.
    Empty the container if it's getting full.
-10. Repeat steps 6-8: second phase through the machine.
-11. When finished: empty the tank, rinse it thoroughly, and fill it with fresh water. Run
-    one more rinse cycle (hold the button 5 seconds, position I, then position O) until
-    the tank is empty.
+10. Repeat steps 7-8: second phase (rinse phase) through the machine.
+11. Throw away the first coffee you make after descaling, just to be sure no residue remains.
 
 ## Gotchas
 
-- Rinse thoroughly with fresh water afterwards: vinegar residue gives the coffee a sour
-  taste.
+- Rinse thoroughly with fresh water: vinegar residue gives the coffee a sour taste.
 - The standard descale cycle is calibrated for EcoDecalk; with vinegar a full double round
-  (phase 1 + 2 + rinse cycle) is the usual approach.
+  (phase 1 + 2 + rinse) is the usual approach.
 
 ## Done when
 
