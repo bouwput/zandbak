@@ -149,24 +149,73 @@ just be BMS protection mode, which confuses diagnostics.
 
 ## Shido LiFePO4 (e.g. the LTZ14S)
 
-Shido documents their own (more conservative) voltage bands for the battery
-capacity indicator — lower than the generic table above, so a Shido will
-always "look" less charged than generic values suggest:
+Shido publishes its own, more conservative bands, and they are lower than the
+generic table above — a healthy Shido will always "look" less charged than
+generic values suggest. Their rule of thumb: **fully charged ≈ 13.04 V**,
+**needs charging below 12.80 V**, **12.40 V is the minimum to start**.
 
-| Indicator | Band | Voltage | Meaning |
+### Shido Connect app SOC bands
+
+Shido's 4-colour SOC ring, as shown in the SHIDO CONNECT app (per battery):
+
+| SOC ring | Band | Total voltage | Cell voltage |
 |---|---|---|---|
-| Green (3 LEDs) | 100–75% | >13.04 V | fully charged |
-| Blue (2 LEDs) | 75–50% | 13.04–12.72 V | |
-| Yellow (1 LED) | 50–25% | 12.72–12.40 V | |
-| Red | 25–0% | <12.40 V | discharged but undamaged; must be ≥12.40 V to start |
-| Damage limit | — | 9.6 V | below this recovery is difficult or impossible |
+| Green | 100–75% | >13.04 V | ≥3.26 V |
+| Blue | 75–50% | 13.04–12.72 V | 3.18–3.26 V |
+| Yellow | 50–25% | 12.72–12.40 V | 3.10–3.18 V |
+| Red | 25–0% | <12.40 V | ≤3.10 V |
 
-Other Shido specifics: never charge above 15 V; use a lithium-specific
-charger; reserve capacity is only ~⅓ of a lead-acid battery, so with any
-parasitic drain (alarm etc.) put it on a lithium maintainer when parked more
-than a week. Official manual:
-[shido-lifepo4-manual.pdf](shido-lifepo4-manual.pdf) (source:
-[e-moto.gr](https://www.e-moto.gr/docs/SHIDO_CONNECT_MANUAL_EN_2019.pdf)).
+Below 12.40 V Shido counts the battery as discharged, but **without risk of
+internal damage**. Below **9.6 V** the low-voltage alarm triggers: stop using
+it and charge immediately — a battery drained under 9.6 V is difficult or
+impossible to recover.
+
+### Shido's blue-LED capacity indicator (non-Connect batteries)
+
+These batteries have no colours, just blue LEDs on the cap — press and hold
+TEST:
+
+| Indication | Meaning |
+|---|---|
+| 3 blue LEDs (FUL) | ready for use (≥~13.0 V) |
+| 2 blue LEDs (MED) | 12.8–13.0 V, needs charging |
+| 1 blue LED (LOW) | <12.8 V, needs charging |
+
+Give it a top-charge even at 3 LEDs when fitting a new battery; it prolongs
+life. Wait **1 hour after charging** before pressing TEST, or you read surface
+charge.
+
+### Charging rules
+
+- **Never above 15.0 V** — not from a charger, and not from the bike: never
+  fit the battery to a vehicle whose regulator can exceed 15.0 V. Above 15.6 V
+  the BMS stops charging, but the cells are irreparably damaged at that point.
+- **No desulfation modes** — a lead-acid charger that pulses above 15.0 V will
+  damage it.
+- Charge at the battery's **STD** current from the SHIDO catalogue, never above
+  its **MAX**. For the LTZ14S that is 2.5 A STD / 25 A MAX.
+- Remove the battery from the vehicle before charging it externally.
+- Optimum operating range is **−10 to +60 °C**; charging stops above 60 °C
+  (over-temperature alarm).
+- Cold morning trick: ignition + headlight on for 10 s, or crank 3 s / wait
+  5 s / repeat — warms the cells for better cranking.
+
+### LTZ14S (Shido catalogue data)
+
+12 V · 5 Ah · 325 CA · 60 Wh · 150 × 87 × 110 mm · 1.12 kg (lead-acid
+equivalent: ~4.2 kg) · terminals + / −.
+
+### Reserve capacity — the catch
+
+Start capacity is higher than lead-acid, but **reserve capacity is only ~⅓**:
+anything left connected (alarm, parking light, GPS) drains a Shido roughly
+**3× faster** than a lead-acid battery. Shido is explicit: if the bike has a
+parasitic drain and sits for **more than a week**, put it on a lithium
+maintainer. They also advise not using the parking light.
+
+Official manual (in this repo, mirrored): [shido-lifepo4-manual.pdf](shido-lifepo4-manual.pdf)
+— source: [AFAM/SHIDO — SHIDO_MANUAL_EN_2021.pdf](https://www.afam-group.com/s/SHIDO_MANUAL_EN_2021.pdf).
+Model data from the [SHIDO catalogue](https://www.afam-group.com/s/20251006_SHIDO_Catalog-digital.pdf).
 
 ## Sources
 
