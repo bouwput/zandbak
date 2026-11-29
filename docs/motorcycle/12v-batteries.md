@@ -14,7 +14,8 @@ each chemistry. Pair with the [NOCO G1100 notes](noco-g1100.md) for charging.
 
 **Measuring rule:** voltage only means something *at rest* — no charger
 connected, no load, and 30+ minutes after the last charge or ride (surface
-charge inflates readings by 0.1–0.3 V). All values at ~20–25 °C.
+charge inflates readings by 0.1–0.3 V). For LiFePO4 allow 2+ hours. All values
+at ~20–25 °C.
 
 ## Resting voltage → state of charge
 
@@ -31,6 +32,7 @@ charge inflates readings by 0.1–0.3 V). All values at ~20–25 °C.
 | 40% | 12.00 V | sulfation risk |
 | 30% | 11.88 V | deep discharge zone |
 | 20% | 11.76 V | battery at risk |
+| 10% | 11.64 V | severe discharge |
 | 0% | 11.50 V | fully discharged |
 
 ### AGM
@@ -46,13 +48,14 @@ charge inflates readings by 0.1–0.3 V). All values at ~20–25 °C.
 | 40% | 12.12 V | damage risk |
 | 30% | 12.00 V | |
 | 20% | 11.88 V | |
-| 0% | 11.60 V | |
+| 10% | 11.76 V | severe discharge |
+| 0% | 11.60 V | fully discharged |
 
 ### Gel
 
 Same curve as AGM, sitting ~0.05 V lower at each point (12.85 V at 100%,
-12.19 V at 50%). Treat AGM values as a close approximation, and note gel is
-the most charge-voltage-sensitive of the lead-acid family.
+12.19 V at 50%) — AGM values are a close approximation. Gel is the most
+charge-voltage-sensitive of the lead-acid family: see the charge limits below.
 
 ### LiFePO4 (lithium)
 
@@ -71,7 +74,7 @@ only a rough guide (±10–15% at best).
 | 30% | 12.90–13.00 V | limit range for regular use |
 | 20% | 12.75–12.90 V | steeper drop begins |
 | 10% | 12.30–12.50 V | critical — charge soon |
-| 0% | ~10.0–11.0 V | BMS cuts off; 0 V at terminals = protection mode, not dead |
+| 0% | ~10.0–11.0 V | BMS cuts off; 0 V at terminals = protection mode, not dead (Shido: never below 9.6 V) |
 
 Quick rules of thumb for LiFePO4: **≥13.3 V** full, **13.1–13.2 V** mid,
 **<12.9 V** recharge soon.
@@ -84,13 +87,13 @@ Quick rules of thumb for LiFePO4: **≥13.3 V** full, **13.1–13.2 V** mid,
 | Weight (same Ah) | heaviest | heavy | heavy | ~⅓ the weight |
 | Cycle life | 200–500 | 300–600 | 300–600 | 2000–5000 |
 | Spill/leak risk | yes (electrolyte) | no | no | no |
-| Venting needed | yes | no | no | no (BMS) |
+| Venting needed | yes | no | no | no |
 | Mounting flexibility | upright only | any angle | any angle | any angle |
 | Vibration tolerance | poor | good | good | excellent |
-| Deep discharge tolerance | poor (sulfation below 50%) | moderate | moderate | good (BMS protects) |
-| Self-discharge | high (5–15%/month) | low (1–3%/month) | low | very low (~2%/month) |
-| Charge voltage (absorption) | 14.2–14.7 V | 14.4–14.8 V | 13.8–14.4 V (strict!) | 14.2–14.6 V |
-| Can the G1100 charge it? | yes | yes | yes | yes (LIB mode) |
+| Deep discharge tolerance | poor (sulfation below 50%) | moderate | moderate (slightly better than AGM) | good (BMS protects) |
+| Self-discharge | high (5–10%/month) | low (1–3%/month) | low (1–3%/month) | very low (~2%/month) |
+| Charge voltage (absorption) | 14.2–14.7 V | 14.4–14.8 V | 13.8–14.1 V (strict) | 14.2–14.6 V |
+| Can the G1100 charge it? | yes (12V NORM) | yes (12V COLD/AGM) | yes (12V NORM = 14.5 V — check the battery's limit) | yes (12V LITHIUM) |
 
 ## Pros and cons
 
@@ -115,14 +118,14 @@ store below ~50%" rule as flooded; heavier than lithium.
 
 ### Gel
 
-**Pros:** sealed like AGM; most vibration/heat tolerant of the lead-acid
-family; very low self-discharge; can recover from deep discharge slightly
-better than AGM.
+**Pros:** sealed like AGM; very vibration tolerant; very low self-discharge;
+can recover from deep discharge slightly better than AGM.
 
-**Cons:** strictest charging limits — over 14.1–14.4 V creates irreversible
-gas pockets in the gel and permanently kills capacity; most expensive
-lead-acid type; lower cranking current than AGM; little real advantage over
-AGM for bike use, so it has mostly fallen out of favour.
+**Cons:** strictest charging limits — above ~14.1 V it forms irreversible gas
+pockets in the gel and permanently loses capacity (many smart chargers'
+"normal" 14.5 V profile is too high); most expensive lead-acid type; lower
+cranking current than AGM; little real advantage over AGM for bike use, so it
+has mostly fallen out of favour.
 
 ### LiFePO4
 
@@ -141,7 +144,7 @@ just be BMS protection mode, which confuses diagnostics.
 
 - Lead-acid of any type: store **full**, ideally on a maintainer (self-discharge + sulfation is the main killer).
 - Flooded discharges fastest, AGM/gel slowest of the lead-acids.
-- LiFePO4: store at ~50–60% (≈13.15 V), disconnect it — its BMS idle draw and self-discharge are tiny, months at a time are fine.
+- LiFePO4: store at ~50–60% (≈13.15 V) and disconnect it — self-discharge is tiny, so months are fine. **But** if anything stays connected (alarm, clock), its usable reserve is only ~⅓ of a lead-acid battery: use a lithium maintainer (Shido: anything over a week).
 - Cold lowers all voltage readings ~0.2 V at 0 °C, ~0.4 V at −20 °C — don't misread a cold-but-full battery.
 
 ## Shido LiFePO4 (e.g. the LTZ14S)
