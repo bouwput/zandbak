@@ -33,6 +33,19 @@ jobs:
       - name: Install image optimizers
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends pngquant
 
+      - name: Decode binary files from base64 parts
+        run: |
+          # Files stored as <path>.b64.part-NN (text-safe for the GitHub MCP)
+          # are concatenated and decoded to <path>.
+          found=0
+          for first in $(find docs -name '*.b64.part-00' | sort); do
+            base="${first%.b64.part-00}"
+            cat "${base}.b64.part-"* | base64 -d > "$base"
+            rm -f "${base}.b64.part-"*
+            found=1
+          done
+          [ "$found" = "0" ] || git status --short
+
       - name: Build site
         run: zensical build
 
