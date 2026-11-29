@@ -27,6 +27,9 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Decode binary assets
+        run: cat assets/g1100-pdf.b64.part* | base64 -d > docs/motorcycle/noco-g1100-user-guide.pdf
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 

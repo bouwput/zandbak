@@ -9,7 +9,7 @@ date: 2026-11-29
 # NOCO Genius G1100 — user guide
 
 Condensed user guide for the G1100 6V/12V smart battery charger (V2.0).
-Original: [no.co/support](https://no.co/support).
+Original: [no.co/support](https://no.co/support). Full PDF: [noco-g1100-user-guide.pdf](noco-g1100-user-guide.pdf).
 
 ## What it charges
 
