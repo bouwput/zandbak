@@ -78,5 +78,8 @@ nav:
       - Telegram bot: guides/telegram-bot.md
   - Projects: projects/index.md
   - Products: products/index.md
+  - Motorcycle:
+      - motorcycle/index.md
+      - NOCO Genius G1100: motorcycle/noco-g1100.md
   - References: references/index.md
   - Tags: tags.md
