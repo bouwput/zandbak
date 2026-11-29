@@ -213,11 +213,10 @@ anything left connected (alarm, parking light, GPS) drains a Shido roughly
 parasitic drain and sits for **more than a week**, put it on a lithium
 maintainer. They also advise not using the parking light.
 
-Official manual (in this repo, mirrored): [shido-lifepo4-manual.pdf](shido-lifepo4-manual.pdf)
-— source: [AFAM/SHIDO — SHIDO_MANUAL_EN_2021.pdf](https://www.afam-group.com/s/SHIDO_MANUAL_EN_2021.pdf).
-Model data from the [SHIDO catalogue](https://www.afam-group.com/s/20251006_SHIDO_Catalog-digital.pdf).
 
 ## Sources
 
 - [Battery Calculators — lead-acid/AGM/gel SOC chart](https://batterycalculators.com/learn/lead-acid-voltage-chart/) (sourced from Battery University / Concorde)
 - [Electronicx — LiFePO4 12V SOC table](https://electronicx.de/lifepo4-voltage-state-of-charge-table)
+- Shido: [SHIDO LiFePO4 manual, 2021 edition](https://www.afam-group.com/s/SHIDO_MANUAL_EN_2021.pdf) — mirrored in this repo as [shido-lifepo4-manual.pdf](shido-lifepo4-manual.pdf)
+- Shido: [SHIDO catalogue](https://www.afam-group.com/s/20251006_SHIDO_Catalog-digital.pdf) (LTZ14S model data)
