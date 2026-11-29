@@ -3,6 +3,7 @@ title: 12V batteries — types, voltage & state of charge
 tags: [reference, motorcycle, electrical, battery]
 kind: reference
 date: 2026-11-29
+updated: 2026-11-29
 ---
 
 # 12V batteries — types, voltage & state of charge
@@ -142,6 +143,27 @@ just be BMS protection mode, which confuses diagnostics.
 - Flooded discharges fastest, AGM/gel slowest of the lead-acids.
 - LiFePO4: store at ~50–60% (≈13.15 V), disconnect it — its BMS idle draw and self-discharge are tiny, months at a time are fine.
 - Cold lowers all voltage readings ~0.2 V at 0 °C, ~0.4 V at −20 °C — don't misread a cold-but-full battery.
+
+## Shido LiFePO4 (e.g. the LTZ14S)
+
+Shido documents their own (more conservative) voltage bands for the battery
+capacity indicator — lower than the generic table above, so a Shido will
+always "look" less charged than generic values suggest:
+
+| Indicator | Band | Voltage | Meaning |
+|---|---|---|---|
+| Green (3 LEDs) | 100–75% | >13.04 V | fully charged |
+| Blue (2 LEDs) | 75–50% | 13.04–12.72 V | |
+| Yellow (1 LED) | 50–25% | 12.72–12.40 V | |
+| Red | 25–0% | <12.40 V | discharged but undamaged; must be ≥12.40 V to start |
+| Damage limit | — | 9.6 V | below this recovery is difficult or impossible |
+
+Other Shido specifics: never charge above 15 V; use a lithium-specific
+charger; reserve capacity is only ~⅓ of a lead-acid battery, so with any
+parasitic drain (alarm etc.) put it on a lithium maintainer when parked more
+than a week. Official manual:
+[shido-lifepo4-manual.pdf](shido-lifepo4-manual.pdf) (source:
+[e-moto.gr](https://www.e-moto.gr/docs/SHIDO_CONNECT_MANUAL_EN_2019.pdf)).
 
 ## Sources
 
