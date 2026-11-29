@@ -7,9 +7,6 @@ title: Projects
 Things being built, modified or figured out. Each page keeps a dated log, because the useful
 question is rarely "what am I doing" and almost always "why did I do it that way in March".
 
-## All projects
-
-_None yet. The first one is probably the home server._
 
 ## Writing a new one
 

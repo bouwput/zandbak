@@ -10,11 +10,6 @@ Gear that earned a page. The only review format that survives contact with reali
 Bias noted up front: I lean buy-it-for-life — welted boots that can be resoled, tools that
 outlive their warranty, European-made when the price gap is bearable.
 
-## Everything
-
-| Product | Category | Verdict |
-|---|---|---|
-| _Nothing yet_ | | |
 
 ## Writing a new one
 

@@ -11,13 +11,6 @@ The measure of a good guide here: **past-me, mid-task, at 23:00, can follow it w
 That means exact commands, the gotchas mentioned *before* they bite, and a "done when" line so
 it's obvious the job actually finished.
 
-## All guides
-
-| Guide | Tags | Time |
-|---|---|---|
-| [Cron jobs](cron-jobs.md) | linux, automation | 20 min |
-| [De'Longhi Magnifica S descaling](delonghi-magnifica-s-descaling.md) | coffee, maintenance | 45 min |
-| [Telegram bot](telegram-bot.md) | telegram, notifications | 20 min |
 
 ## Writing a new one
 
