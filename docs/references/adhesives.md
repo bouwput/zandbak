@@ -1,1 +1,130 @@
-LS0tCnRpdGxlOiBBZGhlc2l2ZXMg4oCUIHdoaWNoIGdsdWUgZm9yIHdoaWNoIHJlcGFpcgp0YWdzOiBbcmVmZXJlbmNlLCByZXBhaXIsIGdsdWUsIHdvcmtzaG9wXQpraW5kOiByZWZlcmVuY2UKZGF0ZTogMjAyNi0xMi0wMQp1cGRhdGVkOiAyMDI2LTEyLTAxCi0tLQoKIyBBZGhlc2l2ZXMg4oCUIHdoaWNoIGdsdWUgZm9yIHdoaWNoIHJlcGFpcgoKUXVpY2sgcmVmZXJlbmNlIGZvciBwaWNraW5nIGdsdWUgZm9yIGEgcmVwYWlyLiBUaGUgdGhyZWUgcXVlc3Rpb25zIHRoYXQgbWF0dGVyOgoqKndoaWNoIG1hdGVyaWFscyoqLCAqKmZsZXhpYmxlIG9yIHJpZ2lkIGpvaW50KiosIGFuZCAqKmRvZXMgaXQgbmVlZCB0byBmaWxsIGEKZ2FwKiouIFNlY29uZCBydWxlOiB0aGUgKnByZXAqIChkZWdyZWFzZSwgcm91Z2hlbiwgY2xhbXApIG1hdHRlcnMgYXMgbXVjaCBhcyB0aGUKZ2x1ZS4gRHV0Y2ggbmFtZXMgaW4gcGFyZW50aGVzZXMgd2hlcmUgdGhleSBkaWZmZXIuCgojIyBRdWljayBjaG9vc2VyCgp8IFJlcGFpciB8IFVzZSB8IE5vdCB8CnwtLS18LS0tfC0tLXwKfCBFbGVjdHJvbmljcyBzaGVsbCAoZWFyYnVkIGNhc2UsIHJlbW90ZSkgfCBUNzAwMC9CNzAwMCB8IFN1cGVyZ2x1ZSB8CnwgU25hcHBlZCByaWdpZCBwbGFzdGljLCBjbGVhbiBicmVhayB8IEVwb3h5IG9yIHBsYXN0aWMgY2VtZW50IHwgSG90IGdsdWUgfAp8IFBsYXN0aWMgdGhhdCBnbHVlIHdvbid0IHN0aWNrIHRvICh3YXh5OiBQUC9QRSkgfCBNZWNoYW5pY2FsIGZpeCBvciBQUC9QRSBwcmltZXIgKyBDQSB8IEV2ZXJ5dGhpbmcgZWxzZSB8CnwgTWV0YWwtdG8tbWV0YWwsIGxvYWQtYmVhcmluZyB8IEVwb3h5IChKQiBXZWxkLXR5cGUpIHwgSG90IGdsdWUgfAp8IFdvb2QgfCBXb29kIGdsdWUgKGNsYW1wZWQpIHwg4oCUIHwKfCBMZWF0aGVyLCBmYWJyaWMsIHZlbmVlciB8IENvbnRhY3QgY2VtZW50IHwgU3VwZXJnbHVlIChzdGlmZiArIHN0YWlucykgfAp8IFJ1YmJlciwgVFBVLCBmbGV4aW5nIHBhcnRzIHwgQ29udGFjdCBjZW1lbnQgb3IgcnViYmVyIENBIHwgUmlnaWQgZXBveHkgfAp8IFF1aWNrIHRlbXBvcmFyeSBmaXggfCBIb3QgZ2x1ZSB8IOKAlCB8CnwgV2F0ZXJwcm9vZi9zZWFsaW5nIGpvaW50IHwgU2lsaWNvbmUgb3IgTVMgcG9seW1lciBraXQgfCDigJQgfAoKIyMgVGhlIGZhbWlsaWVzCgojIyMgQ3lhbm9hY3J5bGF0ZSAoc3VwZXJnbHVlIC8gKnNlY29uZGUgbGlqbSopCgotICoqSG93IGl0IHdvcmtzOioqIHJlYWN0cyB3aXRoIHN1cmZhY2UgbW9pc3R1cmUsIHNldHMgaW4gc2Vjb25kcy4KLSAqKkJlc3QgZm9yOioqIHNtYWxsIHJpZ2lkIHBhcnRzLCBydWJiZXIsIGNsZWFuIHRpZ2h0LWZpdHRpbmcgYnJlYWtzLiBHZWwgQ0EgZm9yIHNsaWdodGx5IHBvcm91cyBvciB2ZXJ0aWNhbCBzdXJmYWNlcy4KLSAqKldlYWsgc3BvdHM6KiogYnJpdHRsZSDigJQgZmFpbHMgb24gZmxleGluZyBvciB2aWJyYXRpbmcgcGFydHM7IGJhcmVseSBmaWxscyBnYXBzOyB3aWNrcyBpbnRvIHNlYW1zIGFuZCBlbGVjdHJvbmljczsgbGVhdmVzIHdoaXRlIGJsb29tIG9uIGdsb3NzeS90cmFuc3BhcmVudCBwbGFzdGljLgotICoqQ3VyZToqKiBoYW5kbGluZyBpbiBzZWNvbmRzLCBmdWxsIHN0cmVuZ3RoIDI0IGguIEFjY2VsZXJhdG9yIHNwcmF5IG1ha2VzIGl0IGluc3RhbnQgYW5kIG1vcmUgYnJpdHRsZS4KLSAqKlN0b3JhZ2U6KiogYWlydGlnaHQgaW4gdGhlIGZyaWRnZSAoMuKAkzggwrBDKTsgbW9pc3R1cmUga2lsbHMgaXQuIEJ1eSBzbWFsbCB0dWJlcyDigJQgYW4gb3BlbmVkIHR1YmUgcmFyZWx5IHN1cnZpdmVzIGEgeWVhci4KCiMjIyBUNzAwMCAvIEI3MDAwIChwaG9uZS1yZXBhaXIgYWRoZXNpdmUsIG5vIGNvbW1vbiBEdXRjaCBuYW1lIOKAlCBhc2sgZm9yICJUNzAwMCIpCgotICoqSG93IGl0IHdvcmtzOioqIHNvbHZlbnQtYmFzZWQgY2xlYXIgYWRoZXNpdmUsIGN1cmVzIHNvZnQgYW5kIHJ1YmJlcnkuIEI3MDAwIHNsaWdodGx5IHRoaW5uZXIsIFQ3MDAwIG1vcmUgcnViYmVyeS4KLSAqKkJlc3QgZm9yOioqIHBob25lL2VhcmJ1ZCBzaGVsbHMsIHNjcmVlbiBiZXplbHMsIGFueXRoaW5nIHNtYWxsIGFuZCBwbGFzdGljIHRoYXQgZ2V0cyBoYW5kbGVkIGFuZCB2aWJyYXRlZC4gVGhlIHN0YW5kYXJkIGluIHJlcGFpciBzaG9wcy4KLSAqKldlYWsgc3BvdHM6Kiogc2xvdzsgc21lbGxzIChzb2x2ZW50KTsgbWVzc2llciB0byBhcHBseSB0aGFuIENBLgotICoqQ3VyZToqKiB0YWNreSBpbiA14oCTMTAgbWluLCB3b3JrYWJsZSBhZnRlciAyNCBoLCBmdWxsIGN1cmUgMjTigJM0OCBoLiBIb2xkIHdpdGggdGFwZS9lbGFzdGljIGJhbmQuCi0gKipTdG9yYWdlOioqIHNxdWVlemUgYWlyIG91dCwgY2FwIHRpZ2h0LCBjb29sIGFuZCBkcnkuIFRpcCBoYXJkZW5zIOKAlCBrZWVwIGEgcGluIHRvIHJlYW0gaXQsIG9yIGJ1eSB3aXRoIGZpbmUgYXBwbGljYXRvciB0aXBzLiAxNeKAkzI1IG1sIHR1YmUgbGFzdHMgeWVhcnMgZm9yIGVsZWN0cm9uaWNzIHdvcmsuCgojIyMgVHdvLXBhcnQgZXBveHkgKCp0d2VlLWNvbXBvbmVudGVubGlqbSAvIGVwb3h5KikKCi0gKipIb3cgaXQgd29ya3M6KiogcmVzaW4gKyBoYXJkZW5lciBjaGVtaWNhbGx5IGN1cmUuIEZpbGxzIGdhcHMsIG5vIHNvbHZlbnQgc2hyaW5rYWdlLgotICoqQmVzdCBmb3I6Kiogc3RydWN0dXJhbCByZXBhaXJzLCBtZXRhbCwgbWl4ZWQgbWF0ZXJpYWxzLCBmaWxsaW5nIHZvaWRzLiBKQiBXZWxkLXR5cGUgc3RlZWwgZXBveHkgZm9yIG1ldGFsOyA1LW1pbnV0ZSBlcG94eSBmb3IgcXVpY2sgcmlnaWQgZml4ZXM7IDI0LWhvdXIgZXBveHkgZm9yIHRoZSBzdHJvbmdlc3QgYm9uZC4KLSAqKldlYWsgc3BvdHM6KiogcmlnaWQgKGJhZCBmb3IgZmxleGluZyBwYXJ0cyksIG5lZWRzIGFjY3VyYXRlIG1peGluZywgY3VyZXMgc2xvd2VyIHRoYW4gcGVvcGxlIGhvcGUuCi0gKipDdXJlOioqICI1IG1pbiIgPSBoYW5kbGluZyBpbiA1IG1pbiwgZnVsbCBzdHJlbmd0aCAyNOKAkzcyIGguIFdhcm0gcm9vbSBzcGVlZHMgaXQgdXAsIGNvbGQgc2xvd3MgaXQgZG93bi4KLSAqKlN0b3JhZ2U6KiogdW5vcGVuZWQgMuKAkzMgeWVhcnMsIGNvb2wuIE9uY2Ugb3BlbmVkLCBjYXJ0cmlkZ2VzL3R1YmVzIGRlZ3JhZGUgZmFzdGVyIOKAlCBidXkgZG91YmxlLXN5cmluZ2Ugc2l6ZXMgcGVyIGpvYi4KCiMjIyBIb3QgZ2x1ZSAoKmhvdG1lbHQgLyBsaWptcGlzdG9vbCopCgotICoqSG93IGl0IHdvcmtzOioqIG1lbHRlZCB0aGVybW9wbGFzdGljIHRoYXQgcmVzb2xpZGlmaWVzIOKAlCBwaHlzaWNhbCwgbm90IGNoZW1pY2FsIGJvbmRpbmcuCi0gKipCZXN0IGZvcjoqKiBmYXN0IHRlbXBvcmFyeSBmaXhlcywgZ2FwIGZpbGxpbmcsIGNhYmxlIHN0cmFpbiByZWxpZWZzLCBwcm90b3R5cGluZy4KLSAqKldlYWsgc3BvdHM6KiogbG93IHN0cmVuZ3RoLCBjcmVlcHMgdW5kZXIgc3VzdGFpbmVkIGxvYWQsIGZhaWxzIHdpdGggaGVhdCAoY2FyIGRhc2hib2FyZCBpbiBzdW1tZXIpIGFuZCBvbiBzbW9vdGggaGFyZCBwbGFzdGljcy4gTG93LXRlbXAgc3RpY2tzIHN0aWNrIHdvcnNlIGJ1dCBtZWx0IGxlc3MuCi0gKipDdXJlOioqIHNlY29uZHMgdG8gYSBtaW51dGUuCi0gKipTdG9yYWdlOioqIHN0aWNrcyBsYXN0IGluZGVmaW5pdGVseS4KCiMjIyBQb2x5dXJldGhhbmUgKFBVKSAoKnBvbHl1cmV0aGFhbmxpam0qLCBHb3JpbGxhIEdsdWUgb3JpZ2luYWwpCgotICoqSG93IGl0IHdvcmtzOioqIGN1cmVzIHdpdGggbW9pc3R1cmUsIGZvYW1zIHdoaWxlIGV4cGFuZGluZy4KLSAqKkJlc3QgZm9yOioqIHBvcm91cyBtYXRlcmlhbHMsIG91dGRvb3Igd29vZCwgcm91Z2ggZ2Fwcy4KLSAqKldlYWsgc3BvdHM6KiogZXhwYW5kcyAoY2xhbXAgZmlybWx5LCBleHBlY3Qgc3F1ZWV6ZS1vdXQgdG8gYmUgdHJpbW1lZCksIHBvb3Igb24gc21vb3RoIG5vbi1wb3JvdXMgcGxhc3RpYywgbW9pc3R1cmUtc2Vuc2l0aXZlIGJlZm9yZSBjdXJpbmcuCi0gKipDdXJlOioqIGNsYW1wIDHigJMyIGgsIGZ1bGwgY3VyZSAyNCBoLiBEYW1wZW4gdGhlIHN1cmZhY2Ugc2xpZ2h0bHkgdG8gYWN0aXZhdGUuCi0gKipTdG9yYWdlOioqIHRoZSBlbmVteSBpcyBtb2lzdHVyZSBpbiB0aGUgYm90dGxlIOKAlCBzcXVlZXplIGFpciBvdXQsIGNhcCB0aWdodCwgc3RvcmUgZHJ5IGFuZCB1cHNpZGUgZG93bjsgc2hlbGYgbGlmZSB+MSB5ZWFyIGFmdGVyIG9wZW5pbmcuCgojIyMgV29vZCBnbHVlLCBQVkEgKCpob3V0bGlqbSopCgotICoqSG93IGl0IHdvcmtzOioqIHdhdGVyLWJhc2VkIGdsdWUgdGhhdCBkcmllcyBhcyB0aGUgd2F0ZXIgbGVhdmVzIHRoZSBqb2ludC4KLSAqKkJlc3QgZm9yOioqIHdvb2Qgb25seS4gQSBwcm9wZXJseSBjbGFtcGVkIGpvaW50IGlzIHN0cm9uZ2VyIHRoYW4gdGhlIHdvb2QgaXRzZWxmLgotICoqV2VhayBzcG90czoqKiBuZWVkcyBsb25nIGZpcm0gY2xhbXBpbmcgKDMw4oCTNjAgbWluIGhhbmRsaW5nLCAyNCBoIGZ1bGwpLCBkb2Vzbid0IGZpbGwgZ2Fwcywgbm90IHdhdGVycHJvb2YgKHN0YW5kYXJkIFBWQSkg4oCUIHVzZSBEMy9ENC1yYXRlZCBmb3Igb3V0ZG9vcnMuCi0gKipTdG9yYWdlOioqIHllYXJzIGlmIGtlcHQgZnJvc3QtZnJlZSBhbmQgY2FwcGVkLgoKIyMjIENvbnRhY3QgY2VtZW50ICgqY29udGFjdGxpam0gLyBwbGFrbGlqbSopCgotICoqSG93IGl0IHdvcmtzOioqIHNvbHZlbnQgZ2x1ZSBhcHBsaWVkIHRvICoqYm90aCoqIHN1cmZhY2VzLCBsZWZ0IHRvIGRyeSB0YWNreSwgdGhlbiBib25kZWQgb24gY29udGFjdCDigJQgaW5zdGFudCwgbm8gcmVwb3NpdGlvbmluZy4KLSAqKkJlc3QgZm9yOioqIGxlYXRoZXIsIGZhYnJpYywgZm9hbSwgdmVuZWVyLCBzaG9lIHNvbGVzLCBsYXJnZSBzaGVldHMuCi0gKipXZWFrIHNwb3RzOioqIG5vIHNlY29uZCBjaGFuY2UgKGFsaWdubWVudCBtdXN0IGJlIHJpZ2h0IHRoZSBmaXJzdCB0aW1lKSwgc29sdmVudCBmdW1lcywgd2VhayBvbiByaWdpZCBwbGFzdGljcy4KLSAqKkN1cmU6KiogaW5zdGFudCBvbiBjb250YWN0LCBmdWxsIHN0cmVuZ3RoIGluIGEgZGF5LgotICoqU3RvcmFnZToqKiBzZWFsZWQsIGNvb2w7IGtlZXAgdGhlIGxpZCBvbiDigJQgc29sdmVudCBldmFwb3JhdGVzIGZhc3QuCgojIyMgU2lsaWNvbmUgJiBNUyBwb2x5bWVyICgqa2l0Kiwgc2FuaXRhcnkgc2lsaWNvbmUgLyBNUy1raXQpCgotICoqSG93IGl0IHdvcmtzOioqIGN1cmVzIHRvIGEgcGVybWFuZW50bHkgcnViYmVyeSBtYXNzLiBTaWxpY29uZSBjdXJlcyB3aXRoIGFpciBtb2lzdHVyZTsgTVMgcG9seW1lciBjdXJlcyBhbmQgcGFpbnRzIG92ZXIsIHN0aWNrcyB0byBtb3JlIHN1cmZhY2VzLgotICoqQmVzdCBmb3I6Kiogc2VhbGluZyBhbmQgd2F0ZXJwcm9vZmluZywgZ2xhc3MsIHRpbGVzLCBmbGV4aWJsZSBqb2ludHMuIE5vdCBhIHN0cnVjdHVyYWwgZ2x1ZSDigJQgaXQgc3RpY2tzLCBidXQgaXQncyBkZXNpZ25lZCB0byBzdGF5IGZsZXhpYmxlLCBub3QgaG9sZCBsb2Fkcy4KLSAqKldlYWsgc3BvdHM6Kiogbm90aGluZyBzdGlja3MgdG8gY3VyZWQgc2lsaWNvbmUgKG5ldmVyIHVzZSBpdCBhcyBhIHJlbGVhc2Ugc3VyZmFjZSBvciB0cnkgdG8gZ2x1ZSBvbnRvIG9sZCBzaWxpY29uZSByZXNpZHVlKTsgcGFpbnQgZG9lc24ndCBzdGljayB0byBzaWxpY29uZS4KLSAqKkN1cmU6Kiogc2tpbi1vdmVyIGluIG1pbnV0ZXMsIHNldmVyYWwgbW0gcGVyIDI0IGggZGVwdGgg4oCUIGRlZXAgYmVhZHMgY3VyZSBzbG93bHkuCi0gKipTdG9yYWdlOioqIGNhcHBlZCB0aWdodCwgbm96emxlIHRhcGVkIG9yIGNhcHBlZCB3aXRoIGEgcGx1Zzsgb3BlbmVkIHR1YmUgbGFzdHMgbW9udGhzLCBub3QgeWVhcnMuCgojIyMgUGxhc3RpYyBzb2x2ZW50IGNlbWVudCAoKnBsYXN0aWNsaWptIC8gQUJTLWNlbWVudCosIG1vZGVsIGNlbWVudCkKCi0gKipIb3cgaXQgd29ya3M6Kiogc29sdmVudCBtZWx0cyB0aGUgdHdvIHBsYXN0aWMgc3VyZmFjZXMgaW50byBlYWNoIG90aGVyIOKAlCBhIHdlbGQsIG5vdCBhIGdsdWUgbGF5ZXIuIE9ubHkgd29ya3Mgb24gdGhlIHNhbWUgcGxhc3RpYyB0eXBlIChQUywgQUJTLCBQTU1BKS4KLSAqKkJlc3QgZm9yOioqIG1vZGVsIGtpdHMsIHJpZ2lkIHBsYXN0aWMgaG91c2luZ3Mgd2l0aCBhIGNsZWFuIGZpdHRpbmcgYnJlYWsuCi0gKipXZWFrIHNwb3RzOioqIHVzZWxlc3Mgb24gZGlzc2ltaWxhciBwbGFzdGljczsgZG9lc24ndCB3b3JrIGF0IGFsbCBvbiBQUC9QRSAodGhlIHdheHkgZmFtaWx5IOKAlCBub3RoaW5nIHNvbHZlbnQtd2VsZHMgdGhlbTsgdXNlIGEgUFAvUEUgcHJpbWVyICsgQ0Egb3IgYSBtZWNoYW5pY2FsIGZpeCkuCi0gKipDdXJlOioqIGhhbmRsaW5nIGluIG1pbnV0ZXMsIGZ1bGwgc3RyZW5ndGggMjQgaC4KLSAqKlN0b3JhZ2U6KiogdGlnaHRseSBjYXBwZWQ7IGV2YXBvcmF0ZXMgcXVpY2tseSB3aGVuIG9wZW4uCgojIyBQcmVwICYgYXBwbGljYXRpb24gcnVsZXMgKGFueSBnbHVlKQoKMS4gKipEZWdyZWFzZSoqIHdpdGggaXNvcHJvcGFub2wgYW5kIGxldCBpdCBmbGFzaCBvZmYuIFNraW4gb2lsIGlzIGdsdWUncyB3b3JzdCBlbmVteS4KMi4gKipSb3VnaGVuKiogc21vb3RoIHN1cmZhY2VzIGxpZ2h0bHkgKHNjdWZmIHBhZCwgZmluZSBzYW5kcGFwZXIpIHVubGVzcyBpdCdzIG9wdGljYWwgcGxhc3RpYy4KMy4gKipEcnktZml0IGZpcnN0KiosIHRoZW4gbWFzayB3aGF0IG11c3Qgc3RheSBjbGVhbi4KNC4gKipUaGluIGxheWVyIHdpbnMuKiogR2x1ZSBpbiBhIGpvaW50IGlzIGEgd2VhayBzcGFjZXI7IG9ubHkgZ2FwIGZpbGxlcnMgKGVwb3h5LCBQVSwgaG90IGdsdWUpIGJlbG9uZyBpbiBnYXBzLgo1LiAqKkNsYW1wIG9yIHRhcGUqKiB3aXRoIGV2ZW4sIGxpZ2h0IHByZXNzdXJlOyBDQSBhbmQgZXBveHkgaGF0ZSBiZWluZyBzcXVlZXplZCBib25lIGRyeS4KNi4gKipSZXNwZWN0IGZ1bGwgY3VyZSoqIGJlZm9yZSBsb2FkaW5nIHRoZSBwYXJ0IOKAlCAiaXQgZmVlbHMgZHJ5IiDiiaAgYm9uZGVkLgoKIyMgU3RvcmFnZSBjaGVhdCBzaGVldAoKfCBHbHVlIHwgRW5lbXkgfCBTdG9yZSB8IExpZmUgKG9wZW5lZCkgfAp8LS0tfC0tLXwtLS18LS0tfAp8IENBIHwgTW9pc3R1cmUgfCBGcmlkZ2UsIGFpcnRpZ2h0IHwgTW9udGhz4oCTMSB5ciB8CnwgVDcwMDAvQjcwMDAgfCBBaXIgaW4gbm96emxlIHwgQ2FwIHRpZ2h0LCBjb29sLCBkcnkgfCBZZWFycyB8CnwgRXBveHkgfCBUaW1lL2hlYXQgfCBDb29sLCBzZWFsZWQgfCAx4oCTMiB5ciB8CnwgUFUgfCBNb2lzdHVyZSB8IERyeSwgY2FwIHRpZ2h0LCB1cHNpZGUgZG93biB8IH4xIHlyIHwKfCBQVkEgfCBGcm9zdCB8IEZyb3N0LWZyZWUgfCBZZWFycyB8CnwgQ29udGFjdCBjZW1lbnQgfCBFdmFwb3JhdGlvbiB8IExpZCB0aWdodCwgY29vbCB8IE1vbnRoc+KAkzEgeXIgfAp8IFNpbGljb25lL01TIHwgTW9pc3R1cmUgfCBDYXBwZWQvbm96emxlIHBsdWdnZWQgfCBNb250aHMgfAp8IFNvbHZlbnQgY2VtZW50IHwgRXZhcG9yYXRpb24gfCBUaWdodGx5IGNhcHBlZCB8IFllYXJzIHwKfCBIb3QgZ2x1ZSB8IE5vdGhpbmcgfCBBbnl3aGVyZSB8IEluZGVmaW5pdGUgfAoKIyMgU2FmZXR5IG5vdGVzCgotIENBIGZ1bWVzIGlycml0YXRlIGV5ZXMvYWlyd2F5czsgYWNjZWxlcmF0b3IgKyBDQSBmdW1lcyB0b2dldGhlciBhcmUgd29yc2Ug4oCUIHZlbnRpbGF0ZS4KLSAqKlVuY3VyZWQgZXBveHkgaXMgYSBzZW5zaXRpemVyKio6IHJlcGVhdGVkIHNraW4gY29udGFjdCBjYW4gY3JlYXRlIGEgcGVybWFuZW50IGxhdGV4LWxpa2UgYWxsZXJneS4gTml0cmlsZSBnbG92ZXMsIGFsd2F5cy4KLSBTb2x2ZW50IGdsdWVzIChUNzAwMCwgY29udGFjdCBjZW1lbnQpIG5lZWQgdmVudGlsYXRpb247IHRoZSBmdW1lcyBhbmQgdGhlIGdsdWUgYm90aC4K
+---
+title: Adhesives — which glue for which repair
+tags: [reference, repair, glue, workshop]
+kind: reference
+date: 2026-12-01
+updated: 2026-12-01
+---
+
+# Adhesives — which glue for which repair
+
+Quick reference for picking glue for a repair. The three questions that matter:
+**which materials**, **flexible or rigid joint**, and **does it need to fill a
+gap**. Second rule: the *prep* (degrease, roughen, clamp) matters as much as the
+glue. Dutch names in parentheses where they differ.
+
+## Quick chooser
+
+| Repair | Use | Not |
+|---|---|---|
+| Electronics shell (earbud case, remote) | T7000/B7000 | Superglue |
+| Snapped rigid plastic, clean break | Epoxy or plastic cement | Hot glue |
+| Plastic that glue won't stick to (waxy: PP/PE) | Mechanical fix or PP/PE primer + CA | Everything else |
+| Metal-to-metal, load-bearing | Epoxy (JB Weld-type) | Hot glue |
+| Wood | Wood glue (clamped) | — |
+| Leather, fabric, veneer | Contact cement | Superglue (stiff + stains) |
+| Rubber, TPU, flexing parts | Contact cement or rubber CA | Rigid epoxy |
+| Quick temporary fix | Hot glue | — |
+| Waterproof/sealing joint | Silicone or MS polymer kit | — |
+
+## The families
+
+### Cyanoacrylate (superglue / *seconde lijm*)
+
+- **How it works:** reacts with surface moisture, sets in seconds.
+- **Best for:** small rigid parts, rubber, clean tight-fitting breaks. Gel CA for slightly porous or vertical surfaces.
+- **Weak spots:** brittle — fails on flexing or vibrating parts; barely fills gaps; wicks into seams and electronics; leaves white bloom on glossy/transparent plastic.
+- **Cure:** handling in seconds, full strength 24 h. Accelerator spray makes it instant and more brittle.
+- **Storage:** airtight in the fridge (2–8 °C); moisture kills it. Buy small tubes — an opened tube rarely survives a year.
+
+### T7000 / B7000 (phone-repair adhesive, no common Dutch name — ask for "T7000")
+
+- **How it works:** solvent-based clear adhesive, cures soft and rubbery. B7000 slightly thinner, T7000 more rubbery.
+- **Best for:** phone/earbud shells, screen bezels, anything small and plastic that gets handled and vibrated. The standard in repair shops.
+- **Weak spots:** slow; smells (solvent); messier to apply than CA.
+- **Cure:** tacky in 5–10 min, workable after 24 h, full cure 24–48 h. Hold with tape/elastic band.
+- **Storage:** squeeze air out, cap tight, cool and dry. Tip hardens — keep a pin to ream it, or buy with fine applicator tips. 15–25 ml tube lasts years for electronics work.
+
+### Two-part epoxy (*twee-componentenlijm / epoxy*)
+
+- **How it works:** resin + hardener chemically cure. Fills gaps, no solvent shrinkage.
+- **Best for:** structural repairs, metal, mixed materials, filling voids. JB Weld-type steel epoxy for metal; 5-minute epoxy for quick rigid fixes; 24-hour epoxy for the strongest bond.
+- **Weak spots:** rigid (bad for flexing parts), needs accurate mixing, cures slower than people hope.
+- **Cure:** "5 min" = handling in 5 min, full strength 24–72 h. Warm room speeds it up, cold slows it down.
+- **Storage:** unopened 2–3 years, cool. Once opened, cartridges/tubes degrade faster — buy double-syringe sizes per job.
+
+### Hot glue (*hotmelt / lijmpistool*)
+
+- **How it works:** melted thermoplastic that resolidifies — physical, not chemical bonding.
+- **Best for:** fast temporary fixes, gap filling, cable strain reliefs, prototyping.
+- **Weak spots:** low strength, creeps under sustained load, fails with heat (car dashboard in summer) and on smooth hard plastics. Low-temp sticks stick worse but melt less.
+- **Cure:** seconds to a minute.
+- **Storage:** sticks last indefinitely.
+
+### Polyurethane (PU) (*polyurethaanlijm*, Gorilla Glue original)
+
+- **How it works:** cures with moisture, foams while expanding.
+- **Best for:** porous materials, outdoor wood, rough gaps.
+- **Weak spots:** expands (clamp firmly, expect squeeze-out to be trimmed), poor on smooth non-porous plastic, moisture-sensitive before curing.
+- **Cure:** clamp 1–2 h, full cure 24 h. Dampen the surface slightly to activate.
+- **Storage:** the enemy is moisture in the bottle — squeeze air out, cap tight, store dry and upside down; shelf life ~1 year after opening.
+
+### Wood glue, PVA (*houtlijm*)
+
+- **How it works:** water-based glue that dries as the water leaves the joint.
+- **Best for:** wood only. A properly clamped joint is stronger than the wood itself.
+- **Weak spots:** needs long firm clamping (30–60 min handling, 24 h full), doesn't fill gaps, not waterproof (standard PVA) — use D3/D4-rated for outdoors.
+- **Storage:** years if kept frost-free and capped.
+
+### Contact cement (*contactlijm / plaklijm*)
+
+- **How it works:** solvent glue applied to **both** surfaces, left to dry tacky, then bonded on contact — instant, no repositioning.
+- **Best for:** leather, fabric, foam, veneer, shoe soles, large sheets.
+- **Weak spots:** no second chance (alignment must be right the first time), solvent fumes, weak on rigid plastics.
+- **Cure:** instant on contact, full strength in a day.
+- **Storage:** sealed, cool; keep the lid on — solvent evaporates fast.
+
+### Silicone & MS polymer (*kit*, sanitary silicone / MS-kit)
+
+- **How it works:** cures to a permanently rubbery mass. Silicone cures with air moisture; MS polymer cures and paints over, sticks to more surfaces.
+- **Best for:** sealing and waterproofing, glass, tiles, flexible joints. Not a structural glue — it sticks, but it's designed to stay flexible, not hold loads.
+- **Weak spots:** nothing sticks to cured silicone (never use it as a release surface or try to glue onto old silicone residue); paint doesn't stick to silicone.
+- **Cure:** skin-over in minutes, several mm per 24 h depth — deep beads cure slowly.
+- **Storage:** capped tight, nozzle taped or capped with a plug; opened tube lasts months, not years.
+
+### Plastic solvent cement (*plasticlijm / ABS-cement*, model cement)
+
+- **How it works:** solvent melts the two plastic surfaces into each other — a weld, not a glue layer. Only works on the same plastic type (PS, ABS, PMMA).
+- **Best for:** model kits, rigid plastic housings with a clean fitting break.
+- **Weak spots:** useless on dissimilar plastics; doesn't work at all on PP/PE (the waxy family — nothing solvent-welds them; use a PP/PE primer + CA or a mechanical fix).
+- **Cure:** handling in minutes, full strength 24 h.
+- **Storage:** tightly capped; evaporates quickly when open.
+
+## Prep & application rules (any glue)
+
+1. **Degrease** with isopropanol and let it flash off. Skin oil is glue's worst enemy.
+2. **Roughen** smooth surfaces lightly (scuff pad, fine sandpaper) unless it's optical plastic.
+3. **Dry-fit first**, then mask what must stay clean.
+4. **Thin layer wins.** Glue in a joint is a weak spacer; only gap fillers (epoxy, PU, hot glue) belong in gaps.
+5. **Clamp or tape** with even, light pressure; CA and epoxy hate being squeezed bone dry.
+6. **Respect full cure** before loading the part — "it feels dry" ≠ bonded.
+
+## Storage cheat sheet
+
+| Glue | Enemy | Store | Life (opened) |
+|---|---|---|---|
+| CA | Moisture | Fridge, airtight | Months–1 yr |
+| T7000/B7000 | Air in nozzle | Cap tight, cool, dry | Years |
+| Epoxy | Time/heat | Cool, sealed | 1–2 yr |
+| PU | Moisture | Dry, cap tight, upside down | ~1 yr |
+| PVA | Frost | Frost-free | Years |
+| Contact cement | Evaporation | Lid tight, cool | Months–1 yr |
+| Silicone/MS | Moisture | Capped/nozzle plugged | Months |
+| Solvent cement | Evaporation | Tightly capped | Years |
+| Hot glue | Nothing | Anywhere | Indefinite |
+
+## Safety notes
+
+- CA fumes irritate eyes/airways; accelerator + CA fumes together are worse — ventilate.
+- **Uncured epoxy is a sensitizer**: repeated skin contact can create a permanent latex-like allergy. Nitrile gloves, always.
+- Solvent glues (T7000, contact cement) need ventilation; the fumes and the glue both.
