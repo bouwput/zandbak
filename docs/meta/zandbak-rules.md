@@ -3,6 +3,7 @@ title: How this wiki works — rules for the machine
 tags: [meta, reference]
 kind: reference
 date: 2026-12-02
+updated: 2026-12-02
 ---
 
 # How this wiki works — rules for the machine
@@ -18,7 +19,8 @@ plan (title, section, outline) and wait for Gordon's go-ahead. He decides what g
 
 ## Structure
 
-Static site: MkDocs Material, repo `bouwput/zandbak`, published via GitHub Pages at
+Static site built with **Zensical** (since 27-11-2026), repo `bouwput/zandbak`, published
+via GitHub Pages at
 <https://bouwput.github.io/zandbak/>. Pages live under `docs/`:
 
 | Folder | Content | Never |
@@ -92,9 +94,11 @@ each section's index.md gives the house default):
 ## Deploy & quality
 
 - After pushing, verify the page renders on the live site before reporting done.
-- Material for MkDocs is EOL 5 May 2027; successor is Zensical (reads `mkdocs.yml`
-  unchanged; already tested on branch `zensical-test`). Until migration, stick to
-  Material-compatible syntax.
+- The site builds with **Zensical** (`zensical build` in CI) since 27-11-2026 — Material
+  for MkDocs is no longer used. Zensical reads `mkdocs.yml` unchanged, so that file stays
+  the site config (see the structure section: don't change it without asking).
+- Admonitions (`!!! note` / `!!! warning`), tabs, tables and task lists all work as
+  before. Search and tags are native in Zensical; no plugin entries needed for search.
 
 ## Known incidents (so they don't repeat)
 
