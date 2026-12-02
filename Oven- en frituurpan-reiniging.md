@@ -8,7 +8,10 @@ Aangebakken, bruine/bruine lakachtige laag in ovens, bakplaten en frituurpannen 
 
 Een sterk alkalisch product saponificeert de polymeerlaag en lost die letterlijk op.
 
-**Check bij aankoop:** etiket moet natriumhydroxide/NaOH vermelden, of het GHS05-pictogram (rood ruitje met bijtende hand) tonen. Milde ontvetters op oplosmiddelbasis pakken de laag minder goed aan.
+**Check bij aankoop:** etiket moet natriumhydroxide/NaOH vermelden, of het GHS05-pictogram (rood ruitje met bijtende hand) tonen.
+
+![GHS05 Corrosion-pictogram](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/GHS-pictogram-acid.svg/250px-GHS-pictogram-acid.svg.png)
+*GHS05 "Corrosief": rode ruit met bijtende hand en aangetast materiaal* Milde ontvetters op oplosmiddelbasis pakken de laag minder goed aan.
 
 ## Producten
 
