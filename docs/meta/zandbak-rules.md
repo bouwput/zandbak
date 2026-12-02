@@ -37,8 +37,12 @@ Static site: MkDocs Material, repo `bouwput/zandbak`, published via GitHub Pages
 
 ## Page format
 
-All pages are in **English**, with YAML frontmatter. Common fields: `title`, `tags` (the
-tag pages are generated from these), `date`, and `updated` when revised.
+**Language:** pages are in English by default. Keep unobvious Dutch terms alongside the
+English (first mention, e.g. *frituurpan* (deep fryer)) so the Dutch source context stays
+traceable. If Gordon explicitly asks for a Dutch-language page, write it in Dutch.
+
+Pages carry YAML frontmatter. Common fields: `title`, `tags` (the tag pages are generated
+from these), `date`, and `updated` when revised.
 
 Per-type frontmatter:
 
@@ -62,7 +66,8 @@ tags: [reference, motorcycle]
 kind: reference
 ```
 
-Suggested skeletons (each section's index.md is authoritative):
+Suggested skeletons (**suggestions, not strict** — deviate when the content calls for it;
+each section's index.md gives the house default):
 
 - **Guide:** one-paragraph intro → `## Before you start` → `## Steps` (numbered) →
   `## Gotchas` (use `!!! warning` admonitions) → `## Done when` → `## Sources`.
@@ -79,6 +84,9 @@ Suggested skeletons (each section's index.md is authoritative):
   (this happened with `adhesives.md`, fixed in commit `ed97712`, 01-12-2026).
 - Only touch `docs/` content files. Don't commit `site/` output (it's gitignored anyway).
 - Commits go to `main`; Actions builds and deploys automatically — no manual step.
+- **After pushing, always report the link to the changed page(s) on GitHub Pages**
+  (<https://bouwput.github.io/zandbak/>), not the page in the repo itself — unless the
+  page lives in `drafts/`, which isn't published.
 - For multi-file commits prefer the `github` MCP `push_files` tool.
 
 ## Deploy & quality
